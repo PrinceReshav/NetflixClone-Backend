@@ -31,3 +31,11 @@ build/
 
 ### VS Code ###
 .vscode/
+
+
+
+uploads/
+*.mp4
+*.jpg
+*.jpeg
+*.png
