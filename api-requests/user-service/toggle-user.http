@@ -1,0 +1,7 @@
+### Login to retrieve a token
+
+PUT http://localhost:8080/api/users/3/toggle-status
+Content-Type: application/json
+Authorization: Bearer eyJhbGciOiJIUzUxMiJ9.eyJyb2xlIjoiQURNSU4iLCJzdWIiOiJuZXRmbGl4ZGVtbzFAbWFpbGluYXRvci5jb20iLCJpYXQiOjE3Njc0MTQxMTUsImV4cCI6MTc3MDAwNjExNX0.gRvte_xDcMG0fGICe9lqpYdNNuQvj4nRBlKFTT1XM9whb2lsySeikTUQowcA92aa3a_aNE4eAPG2rA4c5_peNA
+
+### Bearer token above belongs to the Admin from login in auth-service

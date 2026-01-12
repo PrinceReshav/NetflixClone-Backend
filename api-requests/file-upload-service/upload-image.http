@@ -1,0 +1,11 @@
+### POST request to upload video
+POST http://localhost:8080/api/files/upload/image
+Authorization: Bearer eyJhbGciOiJIUzUxMiJ9.eyJyb2xlIjoiQURNSU4iLCJzdWIiOiJ1c2VyMkBlbWFpbC5jb20iLCJpYXQiOjE3Njc4NDAxMTgsImV4cCI6MTc3MDQzMjExOH0.ozVRxrGAERZAoxEcPY47v-ozcf2G1Iz1fYb_8v7pl_OYBn1MjEgNpitTRJkHj9IrRwkM1OlxfR3Wk1IT1RB5ew
+Content-Type: multipart/form-data; boundary=boundary
+
+
+--boundary
+Content-Disposition: form-data; name="file"; filename="Luka Chipi Bahut Hui Image.jpg"
+
+< C:/Users/princ/OneDrive/Desktop/Luka Chipi Bahut Hui Image.jpg
+--boundary--

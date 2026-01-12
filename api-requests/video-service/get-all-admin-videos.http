@@ -1,0 +1,4 @@
+### GET details for all users
+GET http://localhost:8080/api/videos/admin?page=0&size=10&search=this
+Authorization: Bearer eyJhbGciOiJIUzUxMiJ9.eyJyb2xlIjoiQURNSU4iLCJzdWIiOiJ1c2VyMkBlbWFpbC5jb20iLCJpYXQiOjE3NjgwMTQ4MDQsImV4cCI6MTc3MDYwNjgwNH0.9ZA8OWPNTuAU2N7h_nKu-wHfsr141nM9HldAGgb7ZLHUygzOauohZzkpCBkedwwFkx4qx5bWVNcPob89_NyzLg
+Content-Type: application/json

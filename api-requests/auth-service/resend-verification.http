@@ -1,0 +1,8 @@
+### User Login Request
+POST http://localhost:8080/api/auth/resend-verification
+Content-Type: application/json
+
+{
+  "email" : "netflixdemo2@mailinator.com"
+}
+###

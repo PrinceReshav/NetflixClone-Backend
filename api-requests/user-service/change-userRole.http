@@ -1,0 +1,10 @@
+### Login to retrieve a token
+
+PUT http://localhost:8080/api/users/3/change-role
+Content-Type: application/json
+Authorization: Bearer eyJhbGciOiJIUzUxMiJ9.eyJyb2xlIjoiQURNSU4iLCJzdWIiOiJuZXRmbGl4ZGVtbzFAbWFpbGluYXRvci5jb20iLCJpYXQiOjE3Njc1NDkwMzgsImV4cCI6MTc3MDE0MTAzOH0.MOpzwzaRp70nIpB7Z65B22Pj3aTbB92sQDEdhn_Ili8zUS7bCwpnOXW6XefrLG6HGx0STJUhZYLCu2wdlpTjCA
+
+{
+    "role":"ADMIN"
+}
+### Bearer token above belongs to the Admin from login in auth-service

@@ -1,0 +1,14 @@
+### Login to retrieve a token
+
+POST http://localhost:8080/api/users
+Content-Type: application/json
+Authorization: Bearer eyJhbGciOiJIUzUxMiJ9.eyJyb2xlIjoiQURNSU4iLCJzdWIiOiJuZXRmbGl4ZGVtbzFAbWFpbGluYXRvci5jb20iLCJpYXQiOjE3Njc1MDk0NTgsImV4cCI6MTc3MDEwMTQ1OH0.5bpaasAq2lELyB8QIr02AXqrzaJ6vphNDQNwnPA3rijFgENGsYr-nwdcu3LlTm9p-5Kydz8TowXj8DFR18JBBw
+
+{
+  "email" : "user2@email.com",
+  "password" : "user123",
+  "fullName" : "Demo User",
+  "role" : "ADMIN"
+}
+
+### Bearer token above belongs to the Admin from login in auth-service

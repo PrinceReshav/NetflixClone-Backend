@@ -1,0 +1,4 @@
+### GET request for email Validation
+GET http://localhost:8080/api/auth/validate-email?email=netflixdemo2@mailinator.com
+
+###

@@ -1,0 +1,4 @@
+### GET request for email Validation
+GET http://localhost:8080/api/auth/verify-email?token=6352786b-e6b2-4f82-a0d3-b0c499c5ae5f
+
+###

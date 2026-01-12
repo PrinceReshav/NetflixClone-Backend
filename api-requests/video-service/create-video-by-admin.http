@@ -1,0 +1,20 @@
+### POST Request for videos
+POST http://localhost:8080/api/videos/admin
+Authorization: Bearer eyJhbGciOiJIUzUxMiJ9.eyJyb2xlIjoiQURNSU4iLCJzdWIiOiJ1c2VyMkBlbWFpbC5jb20iLCJpYXQiOjE3NjgwMTQ4MDQsImV4cCI6MTc3MDYwNjgwNH0.9ZA8OWPNTuAU2N7h_nKu-wHfsr141nM9HldAGgb7ZLHUygzOauohZzkpCBkedwwFkx4qx5bWVNcPob89_NyzLg
+Content-Type: application/json
+
+{
+  "title": "Sample Video Title",
+  "description": "This is a sample video description",
+  "src": "video-uuid-here",
+  "poster": "poster-uuid-here",
+  "year": 2024,
+  "rating": "PG-13",
+  "duration": 8100,
+  "categories": ["Action", "Thriller"],
+  "published": false
+}
+
+
+###
+

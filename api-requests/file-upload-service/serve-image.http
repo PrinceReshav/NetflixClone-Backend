@@ -1,0 +1,3 @@
+### GET request to stream video
+GET http://localhost:8080/api/files/image/1f43ac53-f274-4cc9-b79f-cf8d80d84618
+Authorization: Bearer eyJhbGciOiJIUzUxMiJ9.eyJyb2xlIjoiQURNSU4iLCJzdWIiOiJ1c2VyMkBlbWFpbC5jb20iLCJpYXQiOjE3Njc4NDAxMTgsImV4cCI6MTc3MDQzMjExOH0.ozVRxrGAERZAoxEcPY47v-ozcf2G1Iz1fYb_8v7pl_OYBn1MjEgNpitTRJkHj9IrRwkM1OlxfR3Wk1IT1RB5ew

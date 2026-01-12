@@ -1,0 +1,12 @@
+### Registration of  a new user entity
+POST http://localhost:8080/api/auth/signup
+Content-Type: application/json
+
+
+{
+  "email" : "netflixdemo2@mailinator.com",
+  "password" : "12345",
+  "fullName" : "Netflix Demo"
+}
+
+###

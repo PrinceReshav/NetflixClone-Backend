@@ -1,0 +1,3 @@
+### GET details for all users
+GET http://localhost:8080/api/users?page=0&size=10&search=net
+Authorization: Bearer eyJhbGciOiJIUzUxMiJ9.eyJyb2xlIjoiQURNSU4iLCJzdWIiOiJuZXRmbGl4ZGVtbzFAbWFpbGluYXRvci5jb20iLCJpYXQiOjE3Njc1MzAwNjYsImV4cCI6MTc3MDEyMjA2Nn0.mxlsQBTmlRpaB6gCVvChEy6B1H-oc_wDFLcOVdDznZ4GtkDZ5lmPLMS6-tx7xxsDqouI-Q4MBiUyhUKXBMmZkg

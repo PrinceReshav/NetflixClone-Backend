@@ -1,0 +1,20 @@
+### PUT Request for videos
+PUT http://localhost:8080/api/videos/admin/1
+Authorization: Bearer eyJhbGciOiJIUzUxMiJ9.eyJyb2xlIjoiQURNSU4iLCJzdWIiOiJ1c2VyMkBlbWFpbC5jb20iLCJpYXQiOjE3NjgwMTQ4MDQsImV4cCI6MTc3MDYwNjgwNH0.9ZA8OWPNTuAU2N7h_nKu-wHfsr141nM9HldAGgb7ZLHUygzOauohZzkpCBkedwwFkx4qx5bWVNcPob89_NyzLg
+Content-Type: application/json
+
+{
+  "title": "Updated Video Title",
+  "description": "This is Updated video description",
+  "src": "Updated-video-uuid-here",
+  "poster": "Updated-poster-uuid-here",
+  "year": 2024,
+  "rating": "R",
+  "duration": 9100,
+  "categories": ["Drama", "Comedy"],
+  "published": true
+}
+
+
+###
+
